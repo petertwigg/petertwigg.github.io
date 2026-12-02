@@ -47,7 +47,7 @@ Beyond Belief — Into Knowing.
 
 ---
 
-*This was the hopeful half of the answer. For the honest one — what will most likely happen when the machines take the struggle away, and why the inward turn is the road few will take — read Part Two: The Beast We Bring With Us, published 1 December.*
+*This was the hopeful half of the answer. For the honest one — what will most likely happen when the machines take the struggle away, and why the inward turn is the road few will take — read Part Two: The Beast We Bring With Us, published 15 December.*
 
 The essay I'm responding to — Peter Diamandis, *"What Will Humans Do When AI Does Everything Better?"* — is well worth reading in its own right, and gives the fuller context for what I've written here: [metatrends.substack.com](https://metatrends.substack.com/p/what-will-humans-do-when-ai-does)
 
