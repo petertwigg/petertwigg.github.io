@@ -49,7 +49,7 @@ ISBN: 9780645998917
 	<br>
 	<p><strong>A Desktop Ready Reckoner for the Working Practitioner and the Training Student</strong></p>
 	<p>Jung's twenty volumes, consolidated. A working reference for the field — not another summary.</p>
-	<footer><small><center><em>Available now — paperback & hardcover</em></center></small></footer>
+	<footer><small><center><a href="https://www.amazon.com.au/dp/0645998923">Buy on Amazon — paperback & hardcover</a></center></small></footer>
 </blockquote>
 
 *Repertory of Jungian Archetypes & Complexes* brings together the classical Jungian canon — the Collected Works of C. G. Jung and the interpretive scholarship of Marie-Louise von Franz, Erich Neumann, and Edward Edinger — into a single, organised reference. Each entry presents the defining characteristics, core dynamics, symbolic expressions, developmental task, and key source references for the archetype or complex under examination.
@@ -77,7 +77,7 @@ Designed as a desktop ready reckoner — not introductory reading, and not a sub
 
 [**Download the Trade Sheet (PDF)**](/documents/repertory-trade-sheet.pdf) — full specifications, both editions, for libraries, institutes, bookstores, and serious readers.
 
-*Available now in hardcover and paperback — on Amazon, and orderable through any bookshop worldwide via IngramSpark.*
+[**Buy the Repertory on Amazon**](https://www.amazon.com.au/dp/0645998923) — hardcover and paperback. Also orderable through any bookshop worldwide via IngramSpark.
 
 ---
 
