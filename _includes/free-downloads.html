@@ -16,23 +16,28 @@
 </style>
 <script>
 (function () {
-  var MC = 'https://petertwigg.us20.list-manage.com/subscribe/post-json?u=e8119f6e44b03ae49621b2705&id=7e5f8dc97a';
+  var MC = 'https://petertwigg.us20.list-manage.com/subscribe/post?u=e8119f6e44b03ae49621b2705&id=7e5f8dc97a';
   var TAG = '4217064'; // MailChimp tag: book-funnel
   var emailEl = document.getElementById('fd-email');
   var msg = document.getElementById('fd-msg');
   var btns = document.querySelectorAll('.fd-btn');
 
+  // MailChimp retired post-json (404, Dec 2026). Post the standard form into a hidden iframe instead.
   function subscribe(email, done) {
-    var cb = 'fdcb' + Date.now();
     var finished = false;
-    function finish() { if (finished) return; finished = true; try { delete window[cb]; } catch (e) {} if (s.parentNode) s.parentNode.removeChild(s); done(); }
-    window[cb] = function () { finish(); };
-    var s = document.createElement('script');
-    s.src = MC + '&EMAIL=' + encodeURIComponent(email) + '&tags=' + TAG +
-            '&b_e8119f6e44b03ae49621b2705_7e5f8dc97a=&c=' + cb;
-    s.onerror = finish;
-    document.body.appendChild(s);
-    setTimeout(finish, 2500); // never hold the PDF hostage to MailChimp
+    var name = 'fd-frame-' + Date.now();
+    var f = document.createElement('iframe');
+    f.name = name; f.style.display = 'none';
+    document.body.appendChild(f);
+    var form = document.createElement('form');
+    form.method = 'post'; form.action = MC; form.target = name; form.style.display = 'none';
+    var fields = { EMAIL: email, tags: TAG, 'b_e8119f6e44b03ae49621b2705_7e5f8dc97a': '' };
+    for (var k in fields) { var inp = document.createElement('input'); inp.type = 'hidden'; inp.name = k; inp.value = fields[k]; form.appendChild(inp); }
+    document.body.appendChild(form);
+    function finish() { if (finished) return; finished = true; done(); }
+    f.onload = finish;
+    form.submit();
+    setTimeout(finish, 4000); // never hold the PDF hostage to MailChimp
   }
 
   for (var i = 0; i < btns.length; i++) {
