@@ -42,14 +42,15 @@ In my experience many symptoms, such as anxiety, allergies, fears, depression st
 If you are content with being nobody in particular, content not to stand out, you align yourself with the power of the universe. What looks like weakness to the ego is in fact the only true strength. ~ Eckhart Tolle. 
 
 ### School of Knowing
-Join my [7-Day Meditation Challenge](/7dmc) — 7 live daily Zoom sessions with open Q&A, £/€/$25. Build a real daily practice in one week. And if you continue into the School of Knowing, your £/€/$25 is credited toward your first month's tuition. Next session starting: **17 May 2026**.
 
-For a more in-depth path, one year classes commence every January & June. Enrolments are now open for June 2026. Email me at info@petertwigg.com so we can set up a time on Zoom for a short conversation to see whether this path is right for you at this stage of your life. Or if you have any questions, reach out and I will respond.   
+The School of Knowing offers in-depth meditation classes for those ready to move beyond technique into the direct, first-hand experience of the Self. Classes commence every January and June, and enrolments are now open for January 2027. Email me at info@petertwigg.com so we can set up a time on Zoom for a short conversation to see whether this path is right for you at this stage of your life. Or if you have any questions, reach out and I will respond.   
 
 For more details refer here to my [School of Knowing](school-of-knowing) page. 
 
 
-### My Book, "Truth Centred Meditation"
+### My Books
+
+#### Truth Centred Meditation
 
 In November 2023 I published my first book showing how meditating on truth can build a robust [meditation practice](/books), aligning your life with spiritual realms and unlocking your highest potential. The book will equip you with valuable insights and practical techniques to build a strong meditation practice. [Check it out on Amazon now!](https://amzn.to/3RGcAW5)     
 
@@ -58,6 +59,14 @@ In November 2023 I published my first book showing how meditating on truth can b
 	<p><i>Truth Centred Meditation invites you to cultivate a robust meditation practice grounded in the essence of truth. Meditating on truth and embracing it as a way of life can profoundly enhance your existence.</i></p>
 	<footer>Peter Twigg<br><small>Meditation Teacher, Healer & Naturopath</small></footer>
 </blockquote>
+
+#### Repertory of Jungian Archetypes & Complexes
+
+A desktop ready reckoner that consolidates Jung's *Collected Works* and the post-Jungian canon into a single working reference. Available now in paperback and hardcover. [More on the Books page](/books).
+
+#### The Long Light — Collected Essays
+
+Forty-two essays on meditation, consciousness and the contemplative path, gathered from these pages. Forthcoming — launching January 2027. [More on the Books page](/books).
 
 ### Recent Writing
 
@@ -100,62 +109,5 @@ Refer to [Posts](/blog) for a complete list of videos.
 
 Get started with these free guides:
 
-<div style="margin: 20px 0;">
-  <button onclick="
-    const email = prompt('Enter your email to download:');
-    if (email) {
-      fetch('https://hook.us2.make.com/ve32w2okld9hav3jbxgsbfny04yl33qw', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        keepalive: true,
-        body: JSON.stringify({
-          email: email,
-          first_name: email.split('@')[0],
-          resource: 'Meditation Cheatsheet'
-        })
-      });
-      window.location.href = '/documents/my_meditation_cheatsheet.pdf';
-    }
-  " style="display: block; width: 100%; padding: 12px 16px; margin: 10px 0; background-color: #366092; color: white; border: none; border-radius: 4px; font-size: 14px; font-weight: bold; cursor: pointer;">
-    Download Meditation Cheatsheet
-  </button>
-
-  <button onclick="
-    const email = prompt('Enter your email to download:');
-    if (email) {
-      fetch('https://hook.us2.make.com/ve32w2okld9hav3jbxgsbfny04yl33qw', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        keepalive: true,
-        body: JSON.stringify({
-          email: email,
-          first_name: email.split('@')[0],
-          resource: 'Creating My Meditation Space'
-        })
-      });
-      window.location.href = '/documents/creating_my_meditation_space.pdf';
-    }
-  " style="display: block; width: 100%; padding: 12px 16px; margin: 10px 0; background-color: #366092; color: white; border: none; border-radius: 4px; font-size: 14px; font-weight: bold; cursor: pointer;">
-    Download Space Guide
-  </button>
-
-  <button onclick="
-    const email = prompt('Enter your email to download:');
-    if (email) {
-      fetch('https://hook.us2.make.com/ve32w2okld9hav3jbxgsbfny04yl33qw', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        keepalive: true,
-        body: JSON.stringify({
-          email: email,
-          first_name: email.split('@')[0],
-          resource: 'Meditation Mistakes Checklist'
-        })
-      });
-      window.location.href = '/documents/meditation_mistakes_checklist.pdf';
-    }
-  " style="display: block; width: 100%; padding: 12px 16px; margin: 10px 0; background-color: #366092; color: white; border: none; border-radius: 4px; font-size: 14px; font-weight: bold; cursor: pointer;">
-    Download Mistakes Checklist
-  </button>
-</div>
+{% include free-downloads.html %}
 

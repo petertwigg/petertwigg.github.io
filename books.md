@@ -49,7 +49,7 @@ ISBN: 9780645998917
 	<br>
 	<p><strong>A Desktop Ready Reckoner for the Working Practitioner and the Training Student</strong></p>
 	<p>Jung's twenty volumes, consolidated. A working reference for the field — not another summary.</p>
-	<footer><small><center><em>Publication: 2 June 2026 — paperback and hardcover</em></center></small></footer>
+	<footer><small><center><em>Available now — paperback & hardcover</em></center></small></footer>
 </blockquote>
 
 *Repertory of Jungian Archetypes & Complexes* brings together the classical Jungian canon — the Collected Works of C. G. Jung and the interpretive scholarship of Marie-Louise von Franz, Erich Neumann, and Edward Edinger — into a single, organised reference. Each entry presents the defining characteristics, core dynamics, symbolic expressions, developmental task, and key source references for the archetype or complex under examination.
@@ -77,7 +77,21 @@ Designed as a desktop ready reckoner — not introductory reading, and not a sub
 
 [**Download the Trade Sheet (PDF)**](/documents/repertory-trade-sheet.pdf) — full specifications, both editions, for libraries, institutes, bookstores, and serious readers.
 
-*Available globally via Amazon and IngramSpark from 2 June 2026. Purchase links will appear here on publication day.*
+*Available now in hardcover and paperback — on Amazon, and orderable through any bookshop worldwide via IngramSpark.*
+
+---
+
+### Forthcoming: The Long Light — Collected Essays
+
+<blockquote class="photo">
+	<p><strong>Forty-two essays on meditation, consciousness and the contemplative path</strong></p>
+	<p>The weekly letters, gathered and ordered into a single collection — a companion to the practice.</p>
+	<footer><small><center><em>Forthcoming — launching January 2027</em></center></small></footer>
+</blockquote>
+
+*The Long Light* gathers forty-two of the essays written for this site — on the nature of the Self, the stages of the inner path, and the long work of a meditative life — into one collected volume. It carries the same orientation as the weekly writing: practice over belief, knowing over assent, lived experience over received doctrine.
+
+Launching January 2027 in paperback and hardcover. Details and purchase links will appear here closer to release.
 
 ---
 
@@ -100,63 +114,6 @@ These free guides help build your foundation for a strong practice. The book sho
 
 ### Download Resources
 
-<div style="margin: 20px 0;">
-  <button onclick="
-    const email = prompt('Enter your email to download:');
-    if (email) {
-      fetch('https://hook.us2.make.com/ve32w2okld9hav3jbxgsbfny04yl33qw', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        keepalive: true,
-        body: JSON.stringify({
-          email: email,
-          first_name: email.split('@')[0],
-          resource: 'Meditation Cheatsheet'
-        })
-      });
-      window.location.href = '/documents/my_meditation_cheatsheet.pdf';
-    }
-  " style="display: block; width: 100%; max-width: 400px; padding: 15px 20px; margin: 12px 0; background-color: #366092; color: white; border: none; border-radius: 4px; font-size: 16px; font-weight: bold; cursor: pointer;">
-    Download Meditation Cheatsheet (Free)
-  </button>
-
-  <button onclick="
-    const email = prompt('Enter your email to download:');
-    if (email) {
-      fetch('https://hook.us2.make.com/ve32w2okld9hav3jbxgsbfny04yl33qw', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        keepalive: true,
-        body: JSON.stringify({
-          email: email,
-          first_name: email.split('@')[0],
-          resource: 'Creating My Meditation Space'
-        })
-      });
-      window.location.href = '/documents/creating_my_meditation_space.pdf';
-    }
-  " style="display: block; width: 100%; max-width: 400px; padding: 15px 20px; margin: 12px 0; background-color: #366092; color: white; border: none; border-radius: 4px; font-size: 16px; font-weight: bold; cursor: pointer;">
-    Download Space Guide (Free)
-  </button>
-
-  <button onclick="
-    const email = prompt('Enter your email to download:');
-    if (email) {
-      fetch('https://hook.us2.make.com/ve32w2okld9hav3jbxgsbfny04yl33qw', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        keepalive: true,
-        body: JSON.stringify({
-          email: email,
-          first_name: email.split('@')[0],
-          resource: 'Meditation Mistakes Checklist'
-        })
-      });
-      window.location.href = '/documents/meditation_mistakes_checklist.pdf';
-    }
-  " style="display: block; width: 100%; max-width: 400px; padding: 15px 20px; margin: 12px 0; background-color: #366092; color: white; border: none; border-radius: 4px; font-size: 16px; font-weight: bold; cursor: pointer;">
-    Download Mistakes Checklist (Free)
-  </button>
-</div>
+{% include free-downloads.html %}
 
 

@@ -15,17 +15,13 @@ To register your interest, complete your details in the side bar. If you have qu
 <p style="text-align: center;">Meditation - Truth - Presence - Transformation - Awakening - Mindfulness</p>
 
 
-##### Join my 7-Day Truth-Centred Meditation Challenge. 
+##### In-Depth Meditation Classes
 
-Have you got what it takes to meditate without moving for 1 glorious hour? Here we examine the basics along with a little theory and context to help you build a sustainable daily meditation practice. You get to see what it is like and a taste of what it might offer you. 
-
-##### One Year Meditation Class
-
-For a more in-depth path, my one year meditation class commences every January & June. Enrolments are now open for June 2026. Email me at info@petertwigg.com so we can set up a time on Zoom for a short discovery chat to see whether this path is right for you at this stage of your life. In the meanwhile, if you have any questions, reach out and I will respond.   
+The School of Knowing offers in-depth meditation classes commencing every January & June. Enrolments are now open for January 2027. Email me at info@petertwigg.com so we can set up a time on Zoom for a short discovery chat to see whether this path is right for you at this stage of your life. In the meanwhile, if you have any questions, reach out and I will respond.   
 
 ##### Your Invitation 
 
-If you are interested in developing a strong and vibrant meditation practice, consider joining my one year, weekly 2 hour online class.
+If you are interested in developing a strong and vibrant meditation practice, consider joining my in-depth, weekly 2 hour online class.
 
 ##### The Syllabus
 
@@ -101,9 +97,9 @@ To enrol or have questions, email me directly:
 
 ##### Classes Commence: 
 
-* Classes held in time zones: Australasia/UK/EU/Africa Weekly classes commence January & June 2026 
+* Classes held in time zones: Australasia/UK/EU/Africa Weekly classes commence January & June 2027 
 
-* Classes held in the Americas: East & West Coast: Weekly classes commence January & June 2026
+* Classes held in the Americas: East & West Coast: Weekly classes commence January & June 2027
 
 <blockquote>
 	<p><i>A lot there, but good, thanks.  I feel there is so much more depth to learn and understand about the practices, and how they connect to daily life.  In fact, how everything is connected and fits together. Thank you. </i></p>

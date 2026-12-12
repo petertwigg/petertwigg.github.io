@@ -1,0 +1,56 @@
+<!-- Free downloads: email → MailChimp (native, tag book-funnel) → PDF. Replaces the Make.com webhook (deleted 16 Jun 2026). Rebuilt 12 Dec 2026. -->
+<div class="free-downloads" style="margin: 20px 0;">
+  <label for="fd-email" style="display:block; font-weight:bold; margin-bottom:6px;">Your email</label>
+  <input type="email" id="fd-email" placeholder="you@example.com" autocomplete="email" required
+    style="display:block; width:100%; box-sizing:border-box; padding:12px 16px; margin:0 0 6px; border:1px solid #bbb; border-radius:4px; font-size:16px;">
+  <p style="font-size:13px; color:#555; margin:0 0 12px;">You'll also receive Peter's weekly essay. Unsubscribe anytime.</p>
+  <p id="fd-msg" role="alert" style="font-size:14px; color:#a33; margin:0 0 8px; min-height:1em;"></p>
+
+  <button type="button" class="fd-btn" data-pdf="/documents/my_meditation_cheatsheet.pdf">Download Meditation Cheatsheet (Free)</button>
+  <button type="button" class="fd-btn" data-pdf="/documents/creating_my_meditation_space.pdf">Download Space Guide (Free)</button>
+  <button type="button" class="fd-btn" data-pdf="/documents/meditation_mistakes_checklist.pdf">Download Mistakes Checklist (Free)</button>
+</div>
+<style>
+  .fd-btn { display:block; width:100%; padding:12px 16px; margin:10px 0; background-color:#366092; color:#fff; border:none; border-radius:4px; font-size:14px; font-weight:bold; cursor:pointer; }
+  .fd-btn:disabled { opacity:.6; cursor:wait; }
+</style>
+<script>
+(function () {
+  var MC = 'https://petertwigg.us20.list-manage.com/subscribe/post-json?u=e8119f6e44b03ae49621b2705&id=7e5f8dc97a';
+  var TAG = '4217064'; // MailChimp tag: book-funnel
+  var emailEl = document.getElementById('fd-email');
+  var msg = document.getElementById('fd-msg');
+  var btns = document.querySelectorAll('.fd-btn');
+
+  function subscribe(email, done) {
+    var cb = 'fdcb' + Date.now();
+    var finished = false;
+    function finish() { if (finished) return; finished = true; try { delete window[cb]; } catch (e) {} if (s.parentNode) s.parentNode.removeChild(s); done(); }
+    window[cb] = function () { finish(); };
+    var s = document.createElement('script');
+    s.src = MC + '&EMAIL=' + encodeURIComponent(email) + '&tags=' + TAG +
+            '&b_e8119f6e44b03ae49621b2705_7e5f8dc97a=&c=' + cb;
+    s.onerror = finish;
+    document.body.appendChild(s);
+    setTimeout(finish, 2500); // never hold the PDF hostage to MailChimp
+  }
+
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () {
+      var email = (emailEl.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        msg.textContent = 'Please enter a valid email address first.';
+        emailEl.focus();
+        return;
+      }
+      msg.textContent = '';
+      var pdf = this.getAttribute('data-pdf');
+      for (var j = 0; j < btns.length; j++) btns[j].disabled = true;
+      subscribe(email, function () {
+        for (var j = 0; j < btns.length; j++) btns[j].disabled = false;
+        window.location.href = pdf;
+      });
+    });
+  }
+})();
+</script>
