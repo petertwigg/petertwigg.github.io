@@ -86,7 +86,7 @@ Designed as a desktop ready reckoner — not introductory reading, and not a sub
 <blockquote class="photo">
 	<img src="/images/book-cover-long-light.jpg" width="200" alt="The Long Light — cover">
 	<br>
-	<p><strong>Forty-two essays on meditation, consciousness and the contemplative path</strong></p>
+	<p><strong>Collected Essays on Meditation, Alchemy, & Transformation</strong></p>
 	<p>The weekly letters, gathered and ordered into a single collection — a companion to the practice.</p>
 	<footer><small><center><a href="https://www.amazon.com.au/dp/0645998966">Buy on Amazon</a></center></small></footer>
 </blockquote>
