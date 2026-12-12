@@ -84,6 +84,8 @@ Designed as a desktop ready reckoner — not introductory reading, and not a sub
 ### Forthcoming: The Long Light — Collected Essays
 
 <blockquote class="photo">
+	<img src="/images/book-cover-long-light.jpg" width="200" alt="The Long Light — cover">
+	<br>
 	<p><strong>Forty-two essays on meditation, consciousness and the contemplative path</strong></p>
 	<p>The weekly letters, gathered and ordered into a single collection — a companion to the practice.</p>
 	<footer><small><center><em>Forthcoming — launching January 2027</em></center></small></footer>
