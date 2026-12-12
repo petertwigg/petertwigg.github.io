@@ -81,19 +81,19 @@ Designed as a desktop ready reckoner — not introductory reading, and not a sub
 
 ---
 
-### Forthcoming: The Long Light — Collected Essays
+### New: The Long Light — Collected Essays
 
 <blockquote class="photo">
 	<img src="/images/book-cover-long-light.jpg" width="200" alt="The Long Light — cover">
 	<br>
 	<p><strong>Forty-two essays on meditation, consciousness and the contemplative path</strong></p>
 	<p>The weekly letters, gathered and ordered into a single collection — a companion to the practice.</p>
-	<footer><small><center><em>Forthcoming — launching January 2027</em></center></small></footer>
+	<footer><small><center><a href="https://www.amazon.com.au/dp/0645998966">Buy on Amazon</a></center></small></footer>
 </blockquote>
 
 *The Long Light* gathers forty-two of the essays written for this site — on the nature of the Self, the stages of the inner path, and the long work of a meditative life — into one collected volume. It carries the same orientation as the weekly writing: practice over belief, knowing over assent, lived experience over received doctrine.
 
-Launching January 2027 in paperback and hardcover. Details and purchase links will appear here closer to release.
+[**Buy The Long Light on Amazon**](https://www.amazon.com.au/dp/0645998966) — official launch January 2027.
 
 ---
 
