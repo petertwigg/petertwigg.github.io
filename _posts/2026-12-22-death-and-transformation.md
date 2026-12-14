@@ -3,7 +3,7 @@ layout: post
 title: "On Death — Part One: Death & Transformation"
 description: "What the traditions say about death and the life that prepares for it: what dissolves, what continues, the last thought, the gate at the crown, and why every meditation is a rehearsal for the crossing."
 excerpt: "Every tradition I trust treats death as something to be prepared for, and that turns the subject from a grief into a gift. It tells you what to do with the life you still have."
-date: 2026-12-22 09:00:00 +1100
+date: 2026-12-22 10:00:00 +1100
 permalink: /2026/12/22/death-and-transformation/
 slug: death-and-transformation
 tags:
