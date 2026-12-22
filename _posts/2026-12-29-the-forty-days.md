@@ -3,7 +3,7 @@ layout: post
 title: "On Death — Part Two: The Forty Days"
 description: "What the traditions say happens in the weeks after a death: the bardo, the heart weighed against a feather, reading to the dead, and why the living can still help."
 excerpt: "Someone you love has died. Where are they now, and is there anything you can still do for them?"
-date: 2026-12-29 10:00:00 +1100
+date: 2026-12-29 09:00:00 +1100
 permalink: /2026/12/29/the-forty-days/
 slug: the-forty-days
 tags:
