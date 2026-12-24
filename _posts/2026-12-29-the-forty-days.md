@@ -62,7 +62,7 @@ Please don't hear that as a reason to hide your tears. He is clear that grief is
 
 But we are the ones who still have a body, and with it some ground to stand on. They don't. So the help has to flow from us to them. In plain terms:
 
-- **Grieve, but don't ask them to carry your grief.**
+- **Let yourself grieve.** When you can, send them your love rather than your need to have them back.
 - **Sit quietly.** If you sense them, let them be there. Don't summon them, and don't try to start a conversation.
 - **Let the old quarrels go.** Their stories are finished, including the ones with you in them.
 - **Wish them onward,** towards the light.
@@ -71,11 +71,11 @@ There is an older practice too, the one I was doing with my aunt: reading aloud 
 
 It is a kind of map, read aloud by someone who loves them, for spaces of consciousness they have never had to find their way through before.
 
-I'm naming this practice here, not teaching it. It asks for preparation, and for a steady reader. But the heart of it belongs to everyone. One of the greatest gifts you can give someone who has died, Sagan says, is "to be okay yourself" *(p. 285)*.
+I'm naming this practice here, not teaching it. It asks for preparation, and for a steady reader. But nobody is left to find the way alone. "Readings or no readings, they will move on" *(p. 220)*. In the time following a death, spiritual beings come to help the wandering soul, whether or not anyone here knows how. And the heart of the practice belongs to everyone. One of the greatest gifts you can give someone who has died, Sagan says, is "to be okay yourself" *(p. 285)*.
 
 ## If it was long ago
 
-Some of you lost someone years back, and may be thinking that you missed your chance. You didn't fail them. "Readings or no readings, they will move on" *(p. 220)*. The lightening goes on, whether or not anyone knew how to help.
+Some of you lost someone years back, and may be thinking that you missed your chance. You didn't fail them. The lightening goes on, whether or not anyone knew how to help.
 
 ## As light as a feather
 
@@ -89,7 +89,7 @@ There is an ancient text that says this in a single line. It is called the Emera
 
 > *It ascends from earth to heaven, and again it descends to earth, and receives the force of things superior and inferior.*
 
-We needn't wait for death to begin growing lighter. Every time you sit and let something go, a grievance, an old story, a thought you were sure you needed, you take a little weight off the scales. And the stillness you find there is the same stillness you will one day be able to offer someone else. You can't give what you haven't found.
+We needn't wait for death to begin growing lighter. Every time you sit and let something go, a grievance, an old story, a thought you were sure you needed, you take a little weight off the scales. And the stillness you find there is the same stillness you will one day be able to offer someone else.
 
 So if there is someone on your mind as you read this, sit quietly for a while. You don't have to say anything. Be as steady as you can, and wish them well on their way.
 
