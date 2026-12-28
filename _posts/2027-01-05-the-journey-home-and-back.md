@@ -48,7 +48,7 @@ That may sound frightening. Sagan turns it round. Seen from down here, the time 
 
 You don't have to die to meet it. You have almost certainly felt it.
 
-Think of being shut in through a long winter: cold, snow, weeks on end inside a small house. After a while something builds up in you that has to get out. You want to move, to walk, to spend the energy. It’s called cabin fever. It's called cabin fever.
+Think of being shut in through a long winter: cold, snow, weeks on end inside a small house. After a while something builds up in you that has to get out. You want to move, to walk, to spend the energy. It’s called cabin fever.
 
 Or think of being really ill. For days you lie there, barely able to lift your head. Then, as you start to recover, you want to be up and about, and someone has to send you back to bed so that the recovery can finish.
 
@@ -64,9 +64,9 @@ Not every soul rises so far. Some go right up into the highest realms. Others ca
 
 He calls the reason soul gravity. A life spent insisting that only the physical world exists, or turning a deaf ear to one's own spiritual call, leaves the soul heavier, and a heavier soul can't rise as far *(pp. 227–228)*. It is the feather again. Plato tells the same story at the end of the *Republic*: before rebirth, souls must drink from the Forgetful River, and "those who had no wisdom to save them drank more than the measure" *(Republic X, 621a, Penguin Classics, trans. Desmond Lee)*.
 
-There's a figure I keep coming back to here. In 1619, in a stove-heated room in Germany, the young René Descartes had three dreams that he took as a sign of his life's work. Years later he doubted everything he could doubt, right down to the ground, and found one thing still standing: that he was there, doubting. He put it in the words everyone knows: "I think, therefore I am" *(Discourse on the Method, Part IV, 1637, trans. Veitch)*. And asking himself what this "I" was, he answered, "a thinking thing" *(Meditations, II, trans. Molyneux, 1680, p. 16)*.
+There's a figure I am reminded of. In 1619, in a stove-heated room in Germany, the young René Descartes had three dreams that he took as a sign of his life's work. Years later he doubted everything he could doubt, right down to the ground, and found one thing still standing: that he was there, doubting. He put it in the words everyone knows: "I think, therefore I am" *(Discourse on the Method, Part IV, 1637, trans. Veitch)*. And asking himself what this "I" was, he answered, "a thinking thing" *(Meditations, II, trans. Molyneux, 1680, p. 16)*.
 
-Read alchemically, it has the shape of an opening that wasn't held. The fire came, the old structure dissolved, and the everyday thinking mind stepped back into the space and explained what had happened in its own terms. For him personally, I suspect it was a failed alchemical attempt, though I keep an open mind on that. But it's worth noticing that the self he made certain, the thinking self, is exactly the part of us that doesn't outlast the forty days.
+Read alchemically, it has the shape of an opening that wasn't held. The fire came, the old structure dissolved, and the everyday thinking mind stepped back into the space and explained what had happened in its own terms. For him personally, I suspect it was a failed alchemical attempt, though I keep an open mind on that. But it's worth noticing that the mind he made certain, the thinking self, is exactly the part of us that doesn't outlast the forty days.
 
 Much of the modern outlook was built on his answer. I think of Descartes' moment as humanity's acknowledgement of the rational mind and its advancement of scientific thinking.
 

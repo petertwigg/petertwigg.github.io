@@ -26,11 +26,11 @@ If you have lost someone, you may have found yourself asking two questions. Wher
 
 Last week I wrote about [what dissolves at death, and what continues](/2026/12/22/death-and-transformation/). I said that part of my training was learning how to be with someone who has departed, and to help them on their way. This is about that. I'll tell you what the traditions say and what I was taught. You don't have to believe any of it. Hold it lightly, and see whether something in you recognises it.
 
-When a favourite aunt of mine passed away, I read to her. When I tuned into her, there she was, standing in the spaces of consciousness, and I felt almost as if she was waiting for me, just like when I was a small boy. I had always remembered her poise then, and here she was now. As I started reading to her, I noticed how hungry she was for this knowledge.
+When a favourite aunt of mine passed away, I read to her. When I tuned into her, there she was, standing in the spaces of consciousness, and I felt almost as if she was waiting for me, just like when I was a small boy. I had always remembered her poise then, and here she was now. As I read to her, I noticed how hungry she was for this knowledge.
 
 ## The forty days
 
-The Tibetans call this time the *bardo* of becoming, an in-between, and they give it up to seven weeks, "until the forty-ninth day" *(Tibetan Book of the Dead, trans. Kazi Dawa-Samdup, ed. Evans-Wentz, p. 161)*. Other religions point to about forty days. My teacher, Samuel Sagan, offers these figures "only as general indications" *(Sagan, Death: The Great Journey, pp. 217–218)*. It isn't a timetable. My own father, for example, had disappeared on his journey in two weeks. He loved to travel in his life, and I am sure he would have revelled in his afterlife journey too.
+The Tibetans call this time the *bardo* of becoming, an in-between, and they give it up to seven weeks, "until the forty-ninth day" *(Tibetan Book of the Dead, trans. Kazi Dawa-Samdup, ed. Evans-Wentz, p. 161)*. Other religions point to about forty days, give or take. My teacher, Samuel Sagan, offers these figures "only as general indications" *(Sagan, Death: The Great Journey, pp. 217–218)*. It isn't a timetable. My own father, for example, had disappeared on his journey in two weeks. He loved to travel in his life, and I am sure he revelled in his afterlife journey too.
 
 In the first weeks, he says, they still feel like themselves. They are often bewildered. Some don't yet know that they have died *(pp. 191–196)*. This is when people say, a little shyly, "I could have sworn she was in the room."
 
