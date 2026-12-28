@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "On Death — Part Three: The Journey Home, and Back"
-description: "Where the soul goes after the forty days, and how it finds its way back: the journey home, the spiritual fire, soul gravity, Descartes, and the forgetting before rebirth."
-excerpt: "Where does the soul go after the forty days, and how does it find its way back? The journey home, the fire we can meet in stillness, and the road back to birth."
+description: "Where the soul goes after death, and how it finds its way back: the journey home, the spiritual fire, soul gravity, Descartes, and the forgetting before rebirth."
+excerpt: "Where does the soul go after death, and how does it find its way back? The journey home, the fire we can meet in stillness, and the road back to birth."
 date: 2027-01-05 09:00:00 +1100
 permalink: /2027/01/05/the-journey-home-and-back/
 slug: the-journey-home-and-back
@@ -20,7 +20,7 @@ tags:
 author: Peter Twigg
 ---
 
-*Part Three of three. Where the soul goes after the forty days, and how it finds its way back.*
+*Part Three of three. Where the soul goes after death, and how it finds its way back.*
 
 Last week I left a soul on the scales, growing lighter as it shed the life it once carried, dissolving, until it weighed no more than a feather. And I left it with one line from the Emerald Tablet:
 
@@ -30,13 +30,13 @@ That line holds the whole of this last part. The going up, the coming down, and 
 
 ## Going home
 
-When the forty days are done, the soul begins to rise. My teacher, Samuel Sagan, called this the journey to the Archetype: a return to the roots of one's existence, "a re-sourcing", a gathering of fresh forces of spirit *(Sagan, Death: The Great Journey, p. 222)*. By now the soul is no longer a person in the way we use the word. It is consciousness, with some memories of this life and of earlier ones still flowing through it *(p. 224)*.
+After the initial phase following a death, lasting slightly more than a week, the soul begins to rise. My teacher, Samuel Sagan, called this the journey to the Archetype: a return to the roots of one's existence, "a re-sourcing", a gathering of fresh forces of spirit *(Sagan, Death: The Great Journey, p. 222)*. Over the coming journey, the soul begins to shed its astrality, the thoughts, memories, hurts of a lifetime. The soul is no longer a person in the way we use the word. It is consciousness, with some memories of this life and of earlier ones still flowing through it *(p. 224)*.
 
-How high it goes depends on how far it has come. But where it does reach the spiritual worlds, his description is very simple: "The experience is one of coming home" *(p. 224)*.
+How high it goes depends on how far it has come. But where it does reach spiritual worlds, his description is very simple: "The experience is one of coming home" *(p. 224)*.
 
 He asks whether you have ever felt like a stranger here, with a longing for something your mind can't name *(p. 225)*. Most of us have. It is quite normal, he says: a faint memory of where we were between lives.
 
-I feel that homesickness as a faint memory. I make jokes about dying and death, because I know that one day I will return home. That distresses my friends, which amuses me even more.
+I sense that homesickness as a faint memory. I make jokes about dying and death, because I know that one day I will return home. That distresses my friends, which amuses me even more.
 
 ## The fire
 
@@ -48,7 +48,7 @@ That may sound frightening. Sagan turns it round. Seen from down here, the time 
 
 You don't have to die to meet it. You have almost certainly felt it.
 
-Think of being shut in through a long winter: cold, snow, weeks on end inside a small house. After a while something builds up in you that has to get out. You want to move, to walk, to spend the energy.
+Think of being shut in through a long winter: cold, snow, weeks on end inside a small house. After a while something builds up in you that has to get out. You want to move, to walk, to spend the energy. It’s called cabin fever. It's called cabin fever.
 
 Or think of being really ill. For days you lie there, barely able to lift your head. Then, as you start to recover, you want to be up and about, and someone has to send you back to bed so that the recovery can finish.
 
@@ -56,7 +56,7 @@ That compulsion to move isn't just restlessness. It is you coming into contact w
 
 And when we sit on the mat and meditate, it is through stillness that we contact this fire. Winter and illness hold us still by force, and the fire builds. Meditation does the same thing by choice. You hold still, the fire builds, and it burns away a little of what you no longer need. The fire that will one day take the whole astral body can be met now, a little at a time. 
 
-Like knows like. Through that fire, the little flame in you can resonate with angels and other high spiritual beings. That resonance is how the spiritual worlds can be known at all. 
+Like knows like. Through that fire, the little flame in you can resonate with angels and other high spiritual beings. That resonance is how spiritual worlds can be known at all. 
 
 ## Why some go higher
 
