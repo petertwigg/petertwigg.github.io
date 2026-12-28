@@ -93,7 +93,9 @@ We needn't wait for death to begin growing lighter. Every time you sit and let s
 
 So if there is someone on your mind as you read this, sit quietly for a while. You don't have to say anything. Be as steady as you can, and wish them well on their way.
 
-Beyond belief, into knowing.
+Beyond Belief — Into Knowing.
+
+Peter
 
 ---
 

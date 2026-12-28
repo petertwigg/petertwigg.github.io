@@ -100,7 +100,9 @@ That is where this series ends, back in the life you have. In Part One, I wrote 
 
 So the next time you feel that pent-up urge to get out of the house after a long winter, or to get out of bed before you're well, pause for a moment. You'll know what it is.
 
-Beyond belief, into knowing.
+Beyond Belief — Into Knowing.
+
+Peter
 
 ---
 

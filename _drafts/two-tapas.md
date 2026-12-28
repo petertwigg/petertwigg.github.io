@@ -74,7 +74,9 @@ Which leaves me an accidental little parable I can't resist. Order the Spanish t
 
 One covers. One burns. Same five letters, opposite gifts.
 
-Beyond belief, into knowing.
+Beyond Belief — Into Knowing.
+
+Peter
 
 ---
 
