@@ -108,6 +108,6 @@ Beyond belief, into knowing. Even here. Especially here.
 
 ---
 
-This is Part One. Part Two follows what the traditions say happens *after* the crossing: the weeks of the bardo, the judgments, and why the living can still help. It is the work I was trained in, being with someone who has departed and helping them on their way, and I'll speak to it from there.
+This is Part One. [Part Two](/2026/12/29/the-forty-days/) follows what the traditions say happens *after* the crossing: the weeks of the bardo, the judgments, and why the living can still help. It is the work I was trained in, being with someone who has departed and helping them on their way, and I'll speak to it from there.
 
 If you'd like to walk this more deliberately than an essay allows, the door is open. Come and have a look at the [School of Knowing](/school-of-knowing/), and take only what is genuinely yours to take.
